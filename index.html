@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="LRF Gamer — handy website URL, metadata, file and Vimeo tools.">
+  <title>LRF Gamer — Home</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="https://lrfgamer.github.io/" aria-label="LRF Gamer home"><img src="https://logoremakefourwtl.github.io/lrfeditor/logo.png" alt="LRF Gamer logo" onerror="this.hidden=true"><span>LRF <b>Gamer</b></span></a>
+    <nav aria-label="Main navigation">
+      <a href="/home.php/">Home</a><a href="/url.php/">URL tools</a><a href="/url.php/enter/">Open URL</a><a href="/url.php/metadata/">Metadata</a><a href="/url.php/downloader/">File tools</a><a href="/vimeo.php/">Vimeo</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">WELCOME TO LRF GAMER</p>
+      <h1>Useful tools for the <span class="accent">open web.</span></h1>
+      <p class="lede">Open a website, review page information, work with files you have, or watch a Vimeo video using its official player.</p>
+      <a class="button" href="/url.php/">Explore URL tools <span aria-hidden="true">→</span></a>
+    </section>
+    <section class="card-grid" aria-label="Tools">
+      <a class="tool-card" href="/url.php/enter/"><span class="card-icon">↗</span><h2>Enter &amp; Open URL</h2><p>Enter a website address and open it safely in a new tab.</p></a>
+      <a class="tool-card" href="/url.php/metadata/"><span class="card-icon">⌕</span><h2>Website Metadata</h2><p>Prepare a page details report and open its Wayback screenshot.</p></a>
+      <a class="tool-card" href="/url.php/downloader/"><span class="card-icon">⇩</span><h2>Website &amp; File Tools</h2><p>Open a URL or download and encode a local file you select.</p></a>
+      <a class="tool-card" href="/vimeo.php/"><span class="card-icon">▶</span><h2>Vimeo Video</h2><p>Watch Vimeo videos in the official embedded player.</p></a>
+    </section>
+    <section class="panel lorem-panel">
+      <div><p class="eyebrow">A LITTLE LATIN</p><h2>Lorem Ipsum</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Click through to read more.</p></div>
+      <label class="field compact-field">Language
+        <select id="lorem-language"><option value="en">English</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="es-419">Español (Latinoamérica)</option><option value="de-DE">Deutsch</option><option value="ru-RU">Русский</option></select>
+      </label>
+      <a class="button button-secondary" id="lorem-link" href="https://en.wikipedia.org/wiki/Lorem_Ipsum" target="_blank" rel="noopener noreferrer">Click to Lorem Ipsum</a>
+    </section>
+  </main>
+  <footer><span>©2026 LogoRemakeFour. All Rights Reserved.</span><a href="/url.php/">LRF Gamer URL tools</a></footer>
+  <script>
+    const language = document.getElementById('lorem-language');
+    const loremLink = document.getElementById('lorem-link');
+    language.addEventListener('change', () => { loremLink.href = `https://${language.value}.wikipedia.org/wiki/Lorem_Ipsum`; });
+  </script>
+</body>
+</html>
